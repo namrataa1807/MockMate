@@ -1,0 +1,4 @@
+project_id = "mockmate"
+
+[functions.ai-interview]
+verify_jwt = true
